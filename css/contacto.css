@@ -1,0 +1,102 @@
+/* --- Sección contacto (del código original) --- */
+#contacto {
+    background-color: #212f3d; 
+    color: #ecf0f1;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+#contacto h2 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+#contacto h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #3f729b;
+    margin: 10px auto 0;
+}
+
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.contacto-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Estilo para los nuevos íconos */
+.contacto-item ion-icon {
+    font-size: 3.5rem; /* Tamaño del ícono */
+    color: #87b2c7; /* Color que combina con el título h3 */
+    margin-bottom: 10px;
+}
+
+.contacto-item h3 {
+    font-size: 2.5rem;
+    color: #87b2c7; 
+    margin-bottom: 5px;
+}
+
+.contacto-item p,
+.contacto-item a {
+    font-size: 2rem;
+    margin: 0;
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contacto-item a:hover {
+    color: #fff;
+}
+
+.contacto-item img {
+    /* Esta regla ya no es necesaria si usas íconos */
+    display: none; 
+}
+
+
+@media (min-width: 768px) {
+    .contacto-info {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .contacto-item {
+        width: 250px;
+        margin: 0 20px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    #contacto {
+        padding: 40px 10px;
+        margin-top: 40px;
+    }
+
+    .contacto-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contacto-item {
+        width: 100%;
+        margin: 0;
+    }
+}

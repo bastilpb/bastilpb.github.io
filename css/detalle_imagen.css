@@ -1,0 +1,80 @@
+/* --- Vista de detalle (del código original) --- */
+.detail-view {
+    display: none; /* Oculta la vista de detalle por defecto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95); /* Fondo difuminado */
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.detail-view .detail-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    max-width: 90%;
+    max-height: 90%;
+    overflow-y: auto;
+}
+
+.detail-view img {
+    max-width: 100%;
+    max-height: 500px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.detail-view .info {
+    text-align: center;
+}
+
+.detail-view h2 {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.detail-view p {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.detail-view button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    background: #555;
+    color: white;
+    font-size: 1.6rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.detail-view button:hover {
+    background: #333;
+    transform: scale(1.02);
+}
+
+@media (min-width: 768px) {
+    .detail-view .detail-content {
+        flex-direction: row;
+        gap: 50px;
+        max-width: 80%;
+    }
+    .detail-view .info {
+        text-align: left;
+    }
+}

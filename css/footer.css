@@ -1,0 +1,28 @@
+/* --- Estilos del Pie de Página (Footer) --- */
+.footer {
+    background-color: #212f3d; /* Azul oscuro de la paleta */
+    color: #f9f9f9; /* Color de texto claro */
+    padding: 3rem 2rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    margin: 0.5rem 0;
+}
+
+.footer-content a {
+    color: #bdc3c7; /* Color de enlace que combina con la sección de contacto */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #fff; /* Blanco al pasar el cursor */
+    text-decoration: underline;
+}

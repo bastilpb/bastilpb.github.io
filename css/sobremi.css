@@ -1,0 +1,74 @@
+/* --- Sección "Sobre Mí" --- */
+.about-me-section {
+    padding: 8rem 2rem;
+    /* Un blanco ligeramente apagado para armonizar con la paleta */
+    background-color: #f9f9f9;
+    color: #333;
+    text-align: center;
+}
+
+.about-me-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+}
+
+.about-me-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-me-text {
+    text-align: left;
+}
+
+.about-me-text h2 {
+    font-size: 3rem;
+    /* El azul más oscuro de la paleta para el título */
+    color: #212f3d;
+    margin-bottom: 2rem;
+}
+
+.about-me-text p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    /* Un gris más suave para el texto */
+    color: #555;
+}
+
+.about-me-text .btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    /* Un tono de azul más claro para el botón */
+    background-color: #87b2c7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.about-me-text .btn:hover {
+    /* Un tono de azul ligeramente más oscuro al hacer hover */
+    background-color: #5f9ea0;
+}
+
+/* Media Query para pantallas más grandes (Desktop) */
+@media (min-width: 768px) {
+    .about-me-container {
+        flex-direction: row;
+        text-align: left;
+    }
+    .about-me-image {
+        flex-shrink: 0;
+    }
+    .about-me-text {
+        flex-grow: 1;
+    }
+}
