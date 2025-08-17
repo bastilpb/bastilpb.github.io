@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaseArt</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/carousel.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/sobremi.css">
+    <link rel="stylesheet" href="css/detalle_imagen.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+  </head>
+
+  <body>
+
+    <!-- navBar -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="#" class="navbar-brand"><strong>RASE art</strong></a>
+      </div>
+      <div class="navbar-right">
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+
+    <!-- carousel -->
+    <section id="tranding">
+      <div class="container">
+        <h1 class="text-center section-heading"><span><strong>Obras</strong></span></h1>
+      </div>
+      <div class="container">
+        <div class="swiper tranding-slider">
+          <div class="swiper-wrapper" id="wrapp"></div>
+
+          <div class="tranding-slider-control">
+            <div class="swiper-button-prev slider-arrow">
+              <ion-icon name="arrow-back-outline"></ion-icon>
+            </div>
+            <div class="swiper-button-next slider-arrow">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div style="height: 20vh;"></div>
+    
+    <!-- sobre mi -->
+    <section id="sobre-mi" class="about-me-section">
+      <div class="about-me-container">
+        <div class="about-me-image">
+            <img src="images/fotoperfil1.jpg" alt="Foto de perfil">
+        </div>
+        <div class="about-me-text">
+          <h2>Sobre Mí</h2>
+          <p>
+            Mi nombre es Cristhian Jiménez Larco, y mi pasión por el arte ha sido una constante en mi vida desde la infancia. Mis inicios se remontan a los trazos espontáneos de mi niñez y a la audaz expresión del grafiti, que me enseñó a ver el lienzo en cada rincón de la ciudad.
+          </p>
+          <p>
+            Ese amor por la creatividad me llevó a profesionalizarme, obteniendo mi título en Diseño Gráfico. A lo largo de mi carrera, he tenido la oportunidad de experimentar en diversas disciplinas, explorando mundo del tatuaje y, más recientemente, adentrándome en la rica y desafiante técnica de la pintura al óleo.
+          </p>
+          <p>
+            Actualmente, me estoy aventerundando a la creación de retratos y pinturas en lienzo, buscando capturar la esencia de las emociones humanas y la belleza de la naturaleza. Cada obra es una continuación de mi viaje artístico, una pieza que fusiona mi experiencia en diseño con la expresividad del óleo.
+          </p>
+    <a href="#contacto" class="btn">Contáctame</a>
+</div>
+      </div>
+    </section>
+
+    <div style="height: 10vh;"></div>
+
+   <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contacto-info">
+        <div class="contacto-item">
+            <ion-icon name="person-outline"></ion-icon>
+            <p>Cristhian Jimenez</p>
+        </div>
+        <div class="contacto-item">
+            <ion-icon name="call-outline"></ion-icon>
+            <p>+56 9 6347 0718</p>
+        </div>
+        <div class="contacto-item">
+            <ion-icon name="mail-outline"></ion-icon>
+            <p>cristhian.jimenez@gmail.com</p>
+        </div>
+        <div class="contacto-item">
+            <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://www.instagram.com/shinoskiiii" target="_blank">
+                <span>@shinoskiiii</span>
+            </a>
+        </div>
+    </div>
+    </section>
+
+    <!-- detalle imagen -->
+     <section class="detail-view" id="detailView">
+        <div class="detail-content">
+            <img id="detailImage" src="" alt="Imagen de la obra seleccionada">
+            <div class="info">
+                <h2 id="detailTitle"></h2>
+                <p id="detailYear"></p>
+                <p id="detailTechnique"></p>
+                <button id="goBackBtn">Volver a las Obras</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>Sitio web realizado por **Bastian Irribarra y Joaquin Martinez**</p>
+        <p>Sígueme en <a href="https://www.instagram.com/bastilpb" target="_blank">Instagram: bastilpb</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/fill.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/detalle_imagen.js"></script>
+  </body>
+
+</html>
